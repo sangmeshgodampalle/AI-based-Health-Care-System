@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Submit Feedback | AI Healthcare</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background:
+        linear-gradient(rgba(10, 88, 202, 0.4), rgba(255, 255, 255, 0.95)),
+        url("/static/images/hospital-bg.png") no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #0a58ca;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 2rem;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .feedback-box {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: #0a58ca;
+      margin-bottom: 20px;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      resize: vertical;
+    }
+
+    button {
+      background-color: #0a58ca;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 15px;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #084298;
+    }
+
+    p {
+      margin-top: 15px;
+      color: green;
+      font-weight: 500;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #0a58ca;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Submit Feedback</header>
+
+  <main>
+    <div class="feedback-box">
+      <h2>We value your feedback</h2>
+      <form method="POST">
+        <textarea name="comment" rows="5" placeholder="Write your feedback..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      {% if message %}
+        <p>{{ message }}</p>
+      {% endif %}
+
+      <a href="/user_dashboard" class="back-link">← Back to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 AI Healthcare System. All rights reserved.
+  </footer>
+
+</body>
+</html>

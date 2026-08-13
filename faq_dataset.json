@@ -1,0 +1,136 @@
+[
+    {
+      "tag": "lung_symptoms",
+      "patterns": ["What are the symptoms of lung cancer?", "How do I know if I have lung cancer?", "Signs of lung cancer"],
+      "responses": ["Common symptoms include coughing, chest pain, weight loss, and shortness of breath."]
+    },
+    {
+      "tag": "skin_diagnosis",
+      "patterns": ["How is skin disease diagnosed?", "What tests are done for skin conditions?", "How do doctors detect skin disease?"],
+      "responses": ["Skin diseases are usually diagnosed by physical examination or skin biopsy."]
+    },
+    {
+      "tag": "lung_cause",
+      "patterns": ["Can smoking cause lung cancer?", "Does smoking lead to lung cancer?", "Is lung cancer caused by tobacco?"],
+      "responses": ["Yes, smoking is one of the major risk factors for lung cancer."]
+    },
+    {
+      "tag": "skin_treatment",
+      "patterns": ["How is skin disease treated?", "Treatment for skin conditions?", "Can skin problems be cured?"],
+      "responses": ["Skin disease treatments vary but can include creams, antibiotics, or lifestyle changes."]
+    },
+    {
+      "tag":"skin_ecezema",
+      "patterns":["what is ecezema?"],
+      "responses":["A skin condition causing dryness,itchimg, and redness.","It is not contigious.","Often linked to allergies or immune sytsem sesitivity."]
+    },
+    {
+      "tag":"skin_psoriasis",
+      "patterns":["What is psoriasis"],
+      "responses":["A chronic skin disease where skin cells grow too qucikly.","Cause thick,scaly patches.","can affcet scalp,elbows,knees,nails."]
+    },
+    {
+      "tag":"skin_acne",
+      "patterns":["Is acne a disease?"],
+      "responses":["Acne is a common skin condition.",
+        "Caused by clogged pores, bacteria, and hormones.",
+        "Not dangerous but can affect confidence."]
+    },
+    {
+      "tag":"skin_spread",
+      "patterns":["Can skin diseases spread?"],
+      "responses":["Some are contagious (fungal infections, scabies).",
+        "Others are not (eczema, psoriasis)."]
+    },
+    {
+      "tag":"skin_vitiligo",
+      "patterns":["What is vitiligo?"],
+      "responses":[ "A condition where skin loses pigment.",
+        "White patches appear.",
+        "Not harmful, but affects appearance."]
+    },
+    {
+      "tag":"skin_ecezema",
+      "patterns":["What are symptoms of eczema?"],
+      "responses":["Dry, itchy skin",
+        "Red patches",
+        "Cracks or oozing"]
+    },
+    {
+      "tag":"fungal_infection",
+      "patterns":["what are the symptoms of fumgal infections?"],
+      "responses":["Red, itchy ring-shaped rash",
+        "Peeling skin",
+        "Sometimes blisters"]
+    },
+    {
+      "tag":"skin_acne",
+      "patterns":["What are symptoms of acne?"],
+      "responses":["Pimples, blackheads, whiteheads",
+        "Sometimes painful cysts",
+        "Mostly on face, chest, back"]
+    },
+    {
+      "tag":"symptoms_vitiligo",
+      "patterns":["What are symptoms of vitiligo?"],
+      "responses":["White patches on skin",
+        "Hair in patches may turn white"]
+    },
+    {
+      "tag":"symptoms_ecezema",
+      "patterns":["What are common symptoms of eczema?"],
+      "responses":["Dry, itchy skin",
+                  "Red or inflamed patches",
+                  "Cracks or thickened skin",
+                  "Sometimes oozing or crusting"]
+    },
+    {
+      "tag":"skin_acne_oily",
+      "patterns":["Can acne be caused by eating oily food?"],
+      "responses":["Acne is mainly caused by clogged pores, hormones, and bacteria",
+                    "Oily food doesn’t directly cause acne, but unhealthy diet may worsen it.",
+                    "Stress and poor sleep can also trigger breakouts"]
+    },
+    {
+      "tag":"psoriasis_diagnosis",
+      "patterns":["how do doctors diagnose psoriasis?"],
+      "responses":["Physical examination of skin, nails, scalp.",
+                  "Sometimes a skin biopsy.",
+                  "Family history may be considered"]
+    },
+    {
+      "tag":"lung_cancer",
+      "patterns":["what is lung cancer?"],
+      "responses":["A disease where abnormal cells grow in the lungs.",
+        "These cells form tumors that interfere with breathing.",
+        "It can spread to other parts of the body."]
+    },
+    {
+      "tag":"signs_lung_cancer",
+      "patterns":["What are early signs of lung cancer?"],
+      "responses":["Persistent cough",
+        "Chest pain",
+        "Shortness of breath",
+        "Coughing up blood",
+        "Unexplained weight loss"]
+    },
+    {
+      "tag":"lung_cancer",
+      "patterns":[ "Is lung cancer only caused by smoking?"],
+      "responses":["Smoking is the biggest risk factor.",
+        "Non-smokers can also get lung cancer.",
+        "Other causes include air pollution, radon gas, family history, and workplace exposure to chemicals."]
+    },
+    {
+      "tag":"lungcancer_dignosed",
+      "patterns":["How is lung cancer diagnosed?"],
+      "responses":["Chest X-ray or CT scan",
+        "Biopsy of lung tissue",
+        "Blood tests and imaging to check spread"]
+   }
+
+
+
+
+  ]
+  

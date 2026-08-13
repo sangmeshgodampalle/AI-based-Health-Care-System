@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Healthcare System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #f0f4ff, #e0f7fa);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: #0a58ca;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            gap: 20px;
+        }
+
+        .service-link {
+            display: inline-block;
+            padding: 15px 30px;
+            background: white;
+            color: #0a58ca;
+            border: 2px solid #0a58ca;
+            font-size: 1.2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .service-link:hover {
+            background: #0a58ca;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Chatbot Button */
+        #chatbot-icon {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #0a58ca;
+            border-radius: 50%;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            cursor: pointer;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+
+        #chatbot-icon:hover {
+            transform: scale(1.1);
+        }
+
+        #chatbot-icon img {
+            width: 30px;
+            height: 30px;
+        }
+
+        /* Chatbot Box */
+        #chatbot-box {
+            display: none;
+            position: fixed;
+            bottom: 100px;
+            right: 25px;
+            width: 320px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 20px;
+            z-index: 1001;
+            backdrop-filter: blur(10px);
+        }
+
+        #chatbot-box form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        #chatbot-box input[type="text"] {
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+        #chatbot-icon {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #0a58ca;
+            border-radius: 50%;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            cursor: pointer;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        #chatbot-icon:hover {
+            transform: scale(1.1);
+            background: #084298;
+        }
+
+        
+        #chatbot-box button {
+            padding: 10px;
+            background: #0a58ca;
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: 
+            linear-gradient(rgba(10, 88, 202, 0.3), rgba(255, 255, 255, 0.8)),
+            url('/static/bg.png');
+            background-size: cover;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        #chatbot-box button:hover {
+            background: #084298;
+        }
+
+        #chatbot-response {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: left;
+            min-height: 40px;
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 30px 10px;
+            }
+
+            .service-link {
+                width: 80%;
+                font-size: 1.1rem;
+            }
+
+            #chatbot-box {
+                width: 90%;
+                right: 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>AI-Powered Healthcare System</header>
+
+    <main>
+        <a class="service-link" href="/lung">🫁 Lung Cancer Prediction</a>
+        <a class="service-link" href="/skin">🧴 Skin Disease Detection</a>
+        <a class="service-link"  href="/feedback" >💬 Submit Feedback</a>
+        <a class="service-link" href="/">🏠 Back to Home</a>
+    </main>
+
+    <footer>
+        &copy;  AI Healthcare System. Designed with  for better health outcomes.
+    </footer>
+
+<!-- Chatbot Icon -->
+<div id="chatbot-icon" onclick="toggleChatbot()">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C11.4477 2 11 2.44772 11 3V4.12602C7.05338 4.57069 4 7.92017 4 12C4 16.4183 7.58172 20 12 20C16.0798 20 19.4293 16.9466 19.874 13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H19.874C19.4293 7.05338 16.0798 4 12 4V3C12 2.44772 11.5523 2 11 2H12ZM8 13C8.55228 13 9 13.4477 9 14C9 14.5523 8.55228 15 8 15C7.44772 15 7 14.5523 7 14C7 13.4477 7.44772 13 8 13ZM16 13C16.5523 13 17 13.4477 17 14C17 14.5523 16.5523 15 16 15C15.4477 15 15 14.5523 15 14C15 13.4477 15.4477 13 16 13Z"/>
+    </svg>
+</div>
+
+
+    <!-- Chatbot Popup -->
+    <div id="chatbot-box">
+        <form onsubmit="sendChat(event)">
+            <input type="text" id="chat-message" placeholder="Ask a medical question..." required>
+            <button type="submit">Send</button>
+        </form>
+        <div id="chatbot-response">👋 Hello! How can I assist you today?</div>
+    </div>
+
+    <script>
+        function toggleChatbot() {
+            const box = document.getElementById('chatbot-box');
+            box.style.display = box.style.display === 'block' ? 'none' : 'block';
+        }
+
+        async function sendChat(event) {
+            event.preventDefault();
+            const msg = document.getElementById('chat-message').value;
+            const responseBox = document.getElementById('chatbot-response');
+            responseBox.innerHTML = '⏳ Thinking...';
+
+            try {
+                const res = await fetch('/chatbot', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: 'message=' + encodeURIComponent(msg)
+                });
+
+                const html = await res.text();
+                const match = html.match(/<strong>Bot:<\/strong> (.*?)<\/div>/);
+                if (match && match[1]) {
+                    responseBox.innerHTML = match[1];
+                } else {
+                    responseBox.innerHTML = '⚠️ Sorry, I could not understand that.';
+                }
+            } catch (error) {
+                responseBox.innerHTML = '❌ There was an error connecting to the server.';
+            }
+
+            document.getElementById('chat-message').value = '';
+        }
+    </script>
+
+</body>
+</html>

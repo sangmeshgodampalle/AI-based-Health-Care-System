@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registered Users | AI Healthcare</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background:
+        linear-gradient(rgba(10, 88, 202, 0.3), rgba(255, 255, 255, 0.95)),
+        url("/static/images/hospital-bg.png") no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #0a58ca;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 2rem;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0a58ca;
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 90%;
+      margin: auto;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    th {
+      background-color: #0a58ca;
+      color: white;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin: 30px auto;
+      width: max-content;
+      background: #0a58ca;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .back-link:hover {
+      background: #084298;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Registered Users</header>
+
+  <main>
+    <h2>List of Registered Users</h2>
+    <table>
+      <tr><th>ID</th><th>Name</th><th>Email</th></tr>
+      {% for user in users %}
+      <tr>
+        <td>{{ user[0] }}</td>
+        <td>{{ user[1] }}</td>
+        <td>{{ user[2] }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+
+    <a href="/admin_dashboard" class="back-link">← Back to Admin Dashboard</a>
+  </main>
+
+  <footer>
+    &copy; 2025 AI Healthcare System. All rights reserved.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | AI Healthcare</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background:
+        linear-gradient(rgba(10, 88, 202, 0.3), rgba(255, 255, 255, 0.95)),
+        url("/static/bg.png") no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #0a58ca;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 2rem;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 50px 20px;
+    }
+
+    .dashboard {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+      color: #0a58ca;
+    }
+
+    a.button {
+      display: block;
+      margin: 15px auto;
+      padding: 14px 20px;
+      width: 80%;
+      text-decoration: none;
+      background-color: #0a58ca;
+      color: white;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    a.button:hover {
+      background-color: #084298;
+      transform: scale(1.03);
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    #chatbot-icon {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 60px;
+      height: 60px;
+      background: #0a58ca;
+      border-radius: 50%;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.3s ease;
+    }
+
+    #chatbot-icon:hover {
+      transform: scale(1.1);
+    }
+
+    #chatbot-icon svg {
+      width: 28px;
+      height: 28px;
+      fill: white;
+    }
+
+    #chatbot-box {
+      display: none;
+      position: fixed;
+      bottom: 100px;
+      right: 25px;
+      width: 320px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      padding: 20px;
+      z-index: 1001;
+      backdrop-filter: blur(10px);
+    }
+
+    #chatbot-box form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #chatbot-box input[type="text"] {
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    #chatbot-box button {
+      padding: 10px;
+      background: #0a58ca;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #chatbot-response {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      background: #f8f9fa;
+      padding: 10px;
+      border-radius: 8px;
+      min-height: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Admin Dashboard</header>
+
+  <main>
+    <div class="dashboard">
+      <h2>Welcome, Admin</h2>
+      <a class="button" href="/view_users">👥 View Registered Users</a>
+      <a class="button" href="/view_feedback">💬 View Feedback</a>
+      <a class="button" href="/">🏠 Back to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 AI Healthcare System. All rights reserved.
+  </footer>
+
+
+
+</body>
+</html>
